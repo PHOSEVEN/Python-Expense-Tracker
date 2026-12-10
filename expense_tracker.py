@@ -55,6 +55,7 @@ def show_average():
 
 
 def main():
+    print("\n===== PERSONAL BUDGET MANAGER =====")
     while True:
         print("\n===== SUIVI DES DEPENSES =====")
         print("1. Ajouter une depense")
