@@ -55,6 +55,7 @@ def show_average():
 
 
 def main():
+    print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
     while True:
         print("\n===== SUIVI DES DEPENSES =====")
         print("1. Ajouter une depense")
